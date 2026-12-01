@@ -109,7 +109,18 @@
             "position_jerr": 0.0
         },
         {
-            "analyses": [],
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4058-01A",
+                    "uuid": "3ef6f9eb-7757-47be-af13-c6b3b0ea6e25"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4058-01B",
+                    "uuid": "51be6666-6acb-4a1d-acdd-48cb993969d7"
+                }
+            ],
             "decay_constants": {
                 "lambda_k_total": 5.464e-10,
                 "lambda_k_total_error": 0.0
@@ -117,9 +128,9 @@
             "identifier": "4058",
             "j": 0.0007983078168107952,
             "j_err": 1.2112294621746895e-08,
-            "mean_j": 0.0007988717880000973,
-            "mean_j_err": 6.634067018440477e-07,
-            "mean_j_mswd": 2.525104542559301,
+            "mean_j": 0.0007983053590819968,
+            "mean_j_err": 6.629363225590004e-07,
+            "mean_j_mswd": 2.525104542558835,
             "options": {
                 "interpolation_style": "Weighted Mean",
                 "model_kind": "Plane",
@@ -136,7 +147,18 @@
             "position_jerr": 0.0
         },
         {
-            "analyses": [],
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4059-01A",
+                    "uuid": "f8806901-7172-4878-970d-e884eba4c7f2"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4059-01B",
+                    "uuid": "6e93a577-7655-42bc-9904-9323254814cd"
+                }
+            ],
             "decay_constants": {
                 "lambda_k_total": 5.464e-10,
                 "lambda_k_total_error": 0.0
@@ -144,9 +166,9 @@
             "identifier": "4059",
             "j": 0.0007988253112694288,
             "j_err": 1.2112294621746895e-08,
-            "mean_j": 0.0007993896496413169,
-            "mean_j_err": 8.66530432675968e-07,
-            "mean_j_mswd": 2.928159368914182,
+            "mean_j": 0.0007988228535406303,
+            "mean_j_err": 8.659160313379404e-07,
+            "mean_j_mswd": 2.9281593689142755,
             "options": {
                 "interpolation_style": "Weighted Mean",
                 "model_kind": "Plane",
@@ -163,7 +185,18 @@
             "position_jerr": 0.0
         },
         {
-            "analyses": [],
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4060-01A",
+                    "uuid": "4784a7e9-9fe8-4c2c-8c75-0ac89dd6a62a"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4060-01B",
+                    "uuid": "8c607d19-0690-4f64-974b-5bf5cdc94077"
+                }
+            ],
             "decay_constants": {
                 "lambda_k_total": 5.464e-10,
                 "lambda_k_total_error": 0.0
@@ -171,9 +204,9 @@
             "identifier": "4060",
             "j": 0.0007975112666502654,
             "j_err": 1.2112294621746895e-08,
-            "mean_j": 0.0007980746726560315,
-            "mean_j_err": 5.431491377007267e-07,
-            "mean_j_mswd": 1.9818380151417108,
+            "mean_j": 0.0007975088089214671,
+            "mean_j_err": 5.427640253671823e-07,
+            "mean_j_mswd": 1.9818380151415078,
             "options": {
                 "interpolation_style": "Weighted Mean",
                 "model_kind": "Plane",
@@ -190,7 +223,18 @@
             "position_jerr": 0.0
         },
         {
-            "analyses": [],
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4061-01A",
+                    "uuid": "16c6c30c-2efc-4517-8180-aa8371842bd5"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4061-01B",
+                    "uuid": "67fdf1b4-47f0-4861-ae34-b50153173c38"
+                }
+            ],
             "decay_constants": {
                 "lambda_k_total": 5.464e-10,
                 "lambda_k_total_error": 0.0
@@ -198,9 +242,9 @@
             "identifier": "4061",
             "j": 0.0007982147982434965,
             "j_err": 6.325439567995516e-09,
-            "mean_j": 0.000798788541323095,
-            "mean_j_err": 9.221775396923037e-08,
-            "mean_j_mswd": 0.12546583380537676,
+            "mean_j": 0.0007982221714298919,
+            "mean_j_err": 9.215236825483135e-08,
+            "mean_j_mswd": 0.12546583380550913,
             "options": {
                 "interpolation_style": "Weighted Mean",
                 "model_kind": "Plane",
