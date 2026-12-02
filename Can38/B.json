@@ -2,207 +2,107 @@
     "positions": [
         {
             "analyses": [],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "decay_constants": {},
             "identifier": "4054",
             "j": 0.0007982172125585182,
             "j_err": 1.1450328962836682e-08,
-            "mean_j": 0.0,
-            "mean_j_err": 0.0,
-            "mean_j_mswd": 0.0,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 1,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
             "analyses": [],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "decay_constants": {},
             "identifier": "4055",
             "j": 0.0007982172125585182,
             "j_err": 1.1450328962836682e-08,
-            "mean_j": 0.0,
-            "mean_j_err": 0.0,
-            "mean_j_mswd": 0.0,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 2,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
             "analyses": [],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "decay_constants": {},
             "identifier": "4056",
             "j": 0.0007994310994039365,
             "j_err": 1.1451332922794594e-08,
-            "mean_j": 0.0,
-            "mean_j_err": 0.0,
-            "mean_j_mswd": 0.0,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 3,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
             "analyses": [],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "decay_constants": {},
             "identifier": "4057",
             "j": 0.0007986951767529507,
             "j_err": 1.1451332922794594e-08,
-            "mean_j": 0.0,
-            "mean_j_err": 0.0,
-            "mean_j_mswd": 0.0,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 4,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
-            "analyses": [
-                {
-                    "is_omitted": false,
-                    "record_id": "4058-01A",
-                    "uuid": "3ef6f9eb-7757-47be-af13-c6b3b0ea6e25"
-                },
-                {
-                    "is_omitted": false,
-                    "record_id": "4058-01B",
-                    "uuid": "51be6666-6acb-4a1d-acdd-48cb993969d7"
-                }
-            ],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "analyses": [],
+            "decay_constants": {},
             "identifier": "4058",
             "j": 0.0007988742474727505,
             "j_err": 1.212088876904378e-08,
-            "mean_j": 0.0007988717880000973,
-            "mean_j_err": 6.634067018440477e-07,
-            "mean_j_mswd": 2.525104542559301,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 5,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
-            "analyses": [
-                {
-                    "is_omitted": false,
-                    "record_id": "4059-01A",
-                    "uuid": "f8806901-7172-4878-970d-e884eba4c7f2"
-                },
-                {
-                    "is_omitted": false,
-                    "record_id": "4059-01B",
-                    "uuid": "6e93a577-7655-42bc-9904-9323254814cd"
-                }
-            ],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "analyses": [],
+            "decay_constants": {},
             "identifier": "4059",
             "j": 0.0007993921091139701,
             "j_err": 1.212088876904378e-08,
-            "mean_j": 0.0007993896496413169,
-            "mean_j_err": 8.66530432675968e-07,
-            "mean_j_mswd": 2.928159368914182,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 6,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
-            "analyses": [
-                {
-                    "is_omitted": false,
-                    "record_id": "4060-01A",
-                    "uuid": "4784a7e9-9fe8-4c2c-8c75-0ac89dd6a62a"
-                },
-                {
-                    "is_omitted": false,
-                    "record_id": "4060-01B",
-                    "uuid": "8c607d19-0690-4f64-974b-5bf5cdc94077"
-                }
-            ],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "analyses": [],
+            "decay_constants": {},
             "identifier": "4060",
             "j": 0.0007980771321286848,
             "j_err": 1.212088876904378e-08,
-            "mean_j": 0.0007980746726560315,
-            "mean_j_err": 5.431491377007267e-07,
-            "mean_j_mswd": 1.9818380151417108,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 7,
-            "position_jerr": 0.0
+            "position_jerr": null
         },
         {
-            "analyses": [
-                {
-                    "is_omitted": false,
-                    "record_id": "4061-01A",
-                    "uuid": "16c6c30c-2efc-4517-8180-aa8371842bd5"
-                },
-                {
-                    "is_omitted": false,
-                    "record_id": "4061-01B",
-                    "uuid": "67fdf1b4-47f0-4861-ae34-b50153173c38"
-                }
-            ],
-            "decay_constants": {
-                "lambda_k_total": 5.463e-10,
-                "lambda_k_total_error": 0
-            },
+            "analyses": [],
+            "decay_constants": {},
             "identifier": "4061",
             "j": 0.0007987811629051352,
             "j_err": 6.329927715044656e-09,
-            "mean_j": 0.000798788541323095,
-            "mean_j_err": 9.221775396923037e-08,
-            "mean_j_mswd": 0.12546583380537676,
-            "options": {
-                "monitor_age": 28.201,
-                "monitor_material": "Sanidine",
-                "monitor_name": "FC-2"
-            },
+            "mean_j": 0,
+            "mean_j_err": 0,
+            "mean_j_mswd": 0,
+            "options": {},
             "position": 8,
-            "position_jerr": 0.0
+            "position_jerr": null
         }
     ],
     "z": 0.0
