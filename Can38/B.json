@@ -3,8 +3,8 @@
         {
             "analyses": [],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4054",
             "j": 0.0007973638472295289,
@@ -13,16 +13,9 @@
             "mean_j_err": 0.0,
             "mean_j_mswd": 0.0,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 1,
             "position_jerr": 0.0
@@ -30,8 +23,8 @@
         {
             "analyses": [],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4055",
             "j": 0.0007973638472295289,
@@ -40,16 +33,9 @@
             "mean_j_err": 0.0,
             "mean_j_mswd": 0.0,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 2,
             "position_jerr": 0.0
@@ -57,8 +43,8 @@
         {
             "analyses": [],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4056",
             "j": 0.0007985765148748122,
@@ -67,16 +53,9 @@
             "mean_j_err": 0.0,
             "mean_j_mswd": 0.0,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 3,
             "position_jerr": 0.0
@@ -84,8 +63,8 @@
         {
             "analyses": [],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4057",
             "j": 0.000797841495497412,
@@ -94,16 +73,9 @@
             "mean_j_err": 0.0,
             "mean_j_mswd": 0.0,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 4,
             "position_jerr": 0.0
@@ -122,8 +94,8 @@
                 }
             ],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4058",
             "j": 0.0007980201584196808,
@@ -132,16 +104,9 @@
             "mean_j_err": 6.623491680443755e-07,
             "mean_j_mswd": 2.524784244618747,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 5,
             "position_jerr": 0.0
@@ -160,8 +125,8 @@
                 }
             ],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4059",
             "j": 0.0007985376777247834,
@@ -170,16 +135,9 @@
             "mean_j_err": 8.616706827054162e-07,
             "mean_j_mswd": 2.916034745429024,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 6,
             "position_jerr": 0.0
@@ -198,8 +156,8 @@
                 }
             ],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4060",
             "j": 0.0007972240214572889,
@@ -208,16 +166,9 @@
             "mean_j_err": 5.442177619872826e-07,
             "mean_j_mswd": 1.988675623107056,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 7,
             "position_jerr": 0.0
@@ -236,8 +187,8 @@
                 }
             ],
             "decay_constants": {
-                "lambda_k_total": 5.464e-10,
-                "lambda_k_total_error": 0.0
+                "lambda_k_total": 5.463e-10,
+                "lambda_k_total_error": 0
             },
             "identifier": "4061",
             "j": 0.000797927285867251,
@@ -246,16 +197,9 @@
             "mean_j_err": 9.178032118448857e-08,
             "mean_j_mswd": 0.12464595502865183,
             "options": {
-                "interpolation_style": "Weighted Mean",
-                "model_kind": "Plane",
-                "monitor_age": 28.176,
-                "monitor_material": "",
-                "monitor_name": "",
-                "monitor_reference": "FC DP_2022",
-                "monte_carlo_ntrials": 10,
-                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
-                "use_monte_carlo": false,
-                "use_weighted_fit": false
+                "monitor_age": 28.201,
+                "monitor_material": "Sanidine",
+                "monitor_name": "FC-2"
             },
             "position": 8,
             "position_jerr": 0.0
