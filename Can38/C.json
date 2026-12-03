@@ -2,94 +2,236 @@
     "positions": [
         {
             "analyses": [],
-            "decay_constants": {},
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4062",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.0007980771365606649,
+            "j_err": 9.245693951532516e-06,
+            "mean_j": 0.0,
+            "mean_j_err": 0.0,
+            "mean_j_mswd": 0.0,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 1,
-            "position_jerr": null
+            "position_jerr": 0.0
         },
         {
             "analyses": [],
-            "decay_constants": {},
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4063",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.0008009156874789683,
+            "j_err": 6.8563485266990325e-06,
+            "mean_j": 0.0,
+            "mean_j_err": 0.0,
+            "mean_j_mswd": 0.0,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 2,
-            "position_jerr": null
+            "position_jerr": 0.0
         },
         {
             "analyses": [],
-            "decay_constants": {},
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4064",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.0008020860442908097,
+            "j_err": 6.8563485266990325e-06,
+            "mean_j": 0.0,
+            "mean_j_err": 0.0,
+            "mean_j_mswd": 0.0,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 3,
-            "position_jerr": null
+            "position_jerr": 0.0
         },
         {
-            "analyses": [],
-            "decay_constants": {},
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4065-01A",
+                    "uuid": "81313f12-9f3c-4ef1-8980-c63b827d06ec"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4065-01B",
+                    "uuid": "f66df585-4874-4a4b-82ad-812430de4c85"
+                }
+            ],
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4065",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.000795430042190329,
+            "j_err": 6.917951232634002e-06,
+            "mean_j": 0.0007946526988335825,
+            "mean_j_err": 0.00037108667221765005,
+            "mean_j_mswd": 1283.8588559950974,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 4,
-            "position_jerr": null
+            "position_jerr": 0.0
         },
         {
-            "analyses": [],
-            "decay_constants": {},
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4066-01A",
+                    "uuid": "6c778896-a9e4-4a14-bc55-cba95ed77458"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4066-01B",
+                    "uuid": "4110449a-cd74-443b-b19c-aeb4aea58691"
+                }
+            ],
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4066",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.0008016639006146139,
+            "j_err": 7.389634350519055e-06,
+            "mean_j": 0.0008014247180433073,
+            "mean_j_err": 1.072725292753835e-06,
+            "mean_j_mswd": 3.1935482005969402,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 5,
-            "position_jerr": null
+            "position_jerr": 0.0
         },
         {
-            "analyses": [],
-            "decay_constants": {},
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4067-01A",
+                    "uuid": "c76902f8-4df8-4336-8b1b-4bd42f47e840"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4067-01B",
+                    "uuid": "72ecb444-46c5-43a7-8615-481dfeb363f7"
+                }
+            ],
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4067",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.0008035936421741601,
+            "j_err": 6.917951232634004e-06,
+            "mean_j": 0.0008028162988174138,
+            "mean_j_err": 1.7197706458689896e-07,
+            "mean_j_mswd": 0.5372821406286588,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 6,
-            "position_jerr": null
+            "position_jerr": 0.0
         },
         {
-            "analyses": [],
-            "decay_constants": {},
+            "analyses": [
+                {
+                    "is_omitted": false,
+                    "record_id": "4068-01A",
+                    "uuid": "8ace840e-08f1-4fdc-8a98-4d9d414079da"
+                },
+                {
+                    "is_omitted": false,
+                    "record_id": "4068-01B",
+                    "uuid": "07715fe0-2775-4b09-80ef-cfe552d3e2be"
+                }
+            ],
+            "decay_constants": {
+                "lambda_k_total": 5.464e-10,
+                "lambda_k_total_error": 0.0
+            },
             "identifier": "4068",
-            "j": 0,
-            "j_err": 0,
-            "mean_j": 0,
-            "mean_j_err": 0,
-            "mean_j_mswd": 0,
-            "options": {},
+            "j": 0.0007997987833065605,
+            "j_err": 3.9515206705964925e-06,
+            "mean_j": 0.0008015926525913601,
+            "mean_j_err": 3.213995976215983e-07,
+            "mean_j_mswd": 1.3819494106754466,
+            "options": {
+                "interpolation_style": "Weighted Mean",
+                "model_kind": "Plane",
+                "monitor_age": 28.176,
+                "monitor_material": "",
+                "monitor_name": "",
+                "monitor_reference": "FC DP_2022",
+                "monte_carlo_ntrials": 10,
+                "predicted_j_error_type": "SE but if MSWD>1 use SE * sqrt(MSWD)",
+                "use_monte_carlo": false,
+                "use_weighted_fit": false
+            },
             "position": 7,
-            "position_jerr": null
+            "position_jerr": 0.0
         }
     ],
     "z": 0.0
